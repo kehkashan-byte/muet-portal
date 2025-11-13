@@ -1,0 +1,51 @@
+/* Custom CSS for Bootstrap Integration and Vibrant Colors */
+
+/* General Body/Font */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Light gray background */
+}
+
+/* Color Variables for consistency */
+:root {
+  --blue: #003366; /* MUET Primary Blue */
+  --info: #00bcd4; /* Vibrant Cyan/Teal (Bootstrap info color) */
+  --success: #4CAF50; /* Vibrant Green (Alternative to Bootstrap success) */
+  --dark: #212529;
+}
+
+/* Map Bootstrap colors to custom */
+.bg-primary { background-color: var(--blue) !important; }
+.text-primary { color: var(--blue) !important; }
+.btn-info { background-color: var(--info) !important; border-color: var(--info) !important; }
+.text-info { color: var(--info) !important; }
+.text-success { color: var(--success) !important; }
+.border-info { border-color: var(--info) !important; }
+.border-success { border-color: var(--success) !important; }
+
+/* Navbar link active state */
+.navbar-nav .nav-link.active {
+    font-weight: bold;
+    color: var(--info) !important; /* Vibrant color for active link */
+}
+
+/* Hero Section Background (Use your image path) */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThk95-5ZX5JOqVIlQOaEdKkdRM4-c9HT_X7g&s') center/cover no-repeat;
+}
+
+/* Custom Card for Highlights (index.html) */
+.highlight-card-vibrant {
+    border-top: 5px solid var(--info); /* Vibrant border top */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.highlight-card-vibrant:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 51, 102, 0.2) !important;
+}
+
+/* Button Hover Animation */
+.btn-info:hover {
+    background-color: #0097a7 !important; /* Slightly darker teal on hover */
+}
